@@ -1,5 +1,5 @@
 * Document
-  * How to install
+  * [[How to install]]
   * [[Quick start]]
   * [[Parametrize using options]] 
   
