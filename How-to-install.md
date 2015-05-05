@@ -1,4 +1,4 @@
-# How to install Jerkar
+**Installing Jerkar is straightforward :**
 
 1. unzip the [distribution archive](../bin/jerkar-distrib.zip) to the directory you want to install Jerkar : let's call it `[Jerkar install dir]`
 2. make sure that either a valid *JDK* (6 or above) is on your _PATH_ environment variable or that a _JAVA_HOME_ variable is pointing on
