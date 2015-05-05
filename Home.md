@@ -1,6 +1,3 @@
 # Welcome to the jerkar wiki!
 
-* Documentation
-  * How to install
-  * Quick start
-  * Setup using options
+You'll find here pragmatic information about how to use Jerkar.
