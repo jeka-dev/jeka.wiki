@@ -1,4 +1,4 @@
-You can either scaffold project from scratch using Jerkar command or add it manually to an existing project. 
+**You can either scaffold project from scratch using Jerkar command or add it manually to an existing project. **
 
 #### How scaffold a Jerkar project
 1. create a directory named as _groupName.projectName_. You can use only _projectName_ if your project has no group
