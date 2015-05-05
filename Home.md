@@ -1,4 +1,4 @@
-Welcome to the jerkar wiki!
+# Welcome to the jerkar wiki!
 
 * Documentation
   * How to install
