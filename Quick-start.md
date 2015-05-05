@@ -1,6 +1,6 @@
 **You can either scaffold project from scratch** using Jerkar command or add it manually to an existing project.
 
-#### How scaffold a Jerkar project
+#### How to scaffold a Jerkar project
 1. create a directory named as _groupName.projectName_. You can use only _projectName_ if your project has no group
 2. under this directory, execute `jerkar scaffold`. This generates the project structures.
 3. If you are an Eclipse user, you can execute `jerkar eclipse#generateFiles` to generate `.project` and `.classpath` files.
