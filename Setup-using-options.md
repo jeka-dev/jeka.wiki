@@ -1,4 +1,4 @@
-You may want to provide parameters to your build. For example, these parameters can be 
+**You may want to provide parameters to your build**. For example, these parameters can be 
 * server url to deploy/test application 
 * download repository url
 * login/password to connect a repository
@@ -8,11 +8,14 @@ You may want to provide parameters to your build. For example, these parameters 
 Say you want to inject "mavenRepoUrl" with value "http://my.maven/repo".
 
 **Jerkar provides 3 ways to inject the parameters**, each corresponding to a level of configuration :
-* add `mavenRepoUrl=http://my.maven/repo` to [Jerkar install dir]/options.properties 
-* or add `mavenRepoUrl=http://my.maven/repo` to[User home]/.jerkar/options.properties
-* or mention `-mavenRepoUrl=http://my.maven/repo` in the command line
 
-The last take precedence over the previous.
+1. add `mavenRepoUrl=http://my.maven/repo` to [Jerkar install dir]/options.properties 
+
+2.  or add `mavenRepoUrl=http://my.maven/repo` to[User home]/.jerkar/options.properties
+
+3.  or mention `-mavenRepoUrl=http://my.maven/repo` in the command line while running Jerkar
+
+The last take precedence over the previous so the command line mention while override the 
 
 **Jerkar provides 2 ways to get the injected parameters :**  
 * use `org.jerkar.JkOption.get("mavenRepoUrl")` to get the value
