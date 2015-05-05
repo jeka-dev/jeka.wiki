@@ -15,7 +15,7 @@ Say you want to inject "mavenRepoUrl" with value "http://my.maven/repo".
 
 3.  or mention `-mavenRepoUrl=http://my.maven/repo` in the command line while running Jerkar
 
-The last take precedence over the previous so the command line mention while override the 
+3) will override 2) and 2) will override 1). 
 
 **Jerkar provides 2 ways to get the injected parameters :**  
 * use `org.jerkar.JkOption.get("mavenRepoUrl")` to get the value
