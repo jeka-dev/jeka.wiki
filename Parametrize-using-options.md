@@ -29,3 +29,4 @@ public class MyScript extends JkBuild {
 } 
 ```
  
+Jerkar will auto-cast string option to the target field type. See `JkUtilsString#parse(Class,String)` method implementation for details.
